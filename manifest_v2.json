@@ -1,0 +1,49 @@
+{
+  "downloads" : {
+    "xmb10" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.3",
+      "versionCode" : 65539
+    },
+    "xmb10nfc" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.3",
+      "versionCode" : 65539
+    },
+    "xmb11" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.3",
+      "versionCode" : 65539
+    },
+    "xmb11nfc" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.3",
+      "versionCode" : 65539
+    }
+  },
+  "ext" : {
+    "enableAstroBoxCreatorFeatures" : true
+  },
+  "item" : {
+    "author" : [
+      {
+        "bindABAccount" : true,
+        "name" : "914173667"
+      }
+    ],
+    "cover" : "media/cover.jpg",
+    "description" : "深蓝丝绒从一侧拉开，珍珠色数字悬在幕前。暖光落在台面上，映出随时间变换的数字投影。\n\n上排显示小时，下排显示分钟，台面投影与时间同步变化。息屏时只保留双行时间。",
+    "icon" : "media/icon.png",
+    "id" : "979800636394",
+    "name" : "蓝幕时刻",
+    "preview" : [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "restype" : "watchface"
+  },
+  "links" : [
+
+  ]
+}
